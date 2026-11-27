@@ -1,0 +1,18 @@
+body {
+    font-family: var(--font-primary);
+    background-color: var(--color-background);
+    color: var(--color-dark);
+    min-width: 320px;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+
+

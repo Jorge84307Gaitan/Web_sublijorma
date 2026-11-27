@@ -1,0 +1,126 @@
+
+.storefront-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-background);
+}
+
+/* Encabezado */
+.storefront-header {
+    background-color: #FFFFFF;
+    color: var(--color-dark);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.storefront-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.storefront-logo {
+    font-size: 28px;
+    margin-bottom: 5px;
+    color: var(--color-dark);
+}
+
+/* Contenido principal */
+.storefront-main {
+    flex: 1;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+    background-color: var(--color-background);
+}
+
+/* Pie de página */
+.storefront-footer {
+    background-color: var(--color-dark);
+    color: var(--color-background);
+    padding: 20px 0;
+    text-align: center;
+}
+
+/*Estilos para la barra de navegación*/
+.storefront-nav {
+    display: flex;
+    justify-content: center;
+    
+}
+.storefront-nav-list {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.storefront-nav a:hover {
+    color: var(--color-primary);
+    }
+
+.storefront-nav a {
+    text-decoration:none;
+    color: var(--color-dark);
+    font-weight: bold;
+    transition: color 0.4s ease;
+    font-family: var(--font-decorative);
+}
+
+.storefront-logo{
+    max-width: 100%;
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.storefront-brand{
+    display: flex;
+    align-items: center;
+    gap: 10px;;
+    
+}
+
+.eslogan {
+    font-family: var(--font-decorative);
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+
+    .storefront-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .storefront-brand {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .storefront-logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .storefront-nav {
+        width: 100%;
+    }
+
+    .storefront-nav-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .storefront-main {
+        width: 92%;
+        padding: 25px 0;
+    }
+}

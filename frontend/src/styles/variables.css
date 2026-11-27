@@ -1,0 +1,35 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+  /* Colores de SubliJorma */
+  --color-primary: #f058b6;
+  --color-secondary: #FFF0E8;
+  --color-dark: #382820;
+  --color-text: #62534D;
+  --color-background: #FFF9F2;
+  --color-border: #EADFD5;
+
+  /* Colores complementarios */
+  --color-accent: #55BDB5;
+  --color-highlight: #F5C96A;
+  --color-lavender: #B9A2D9;
+
+  /* Tipografía */
+  --font-primary: Arial, sans-serif;
+
+  /* Bordes */
+  --radius-small: 6px;
+  --radius-medium: 12px;
+  --radius-large: 20px;
+
+  /* Sombras */
+  --shadow-card: 0 4px 15px rgba(56, 40, 32, 0.08);
+
+  /*Tipos de letra*/
+  --font-primary: "Open Sans", sans-serif;
+  --font-heading: "Dancing Script", cursive;
+  --font-decorative: "Roboto Condensed", sans-serif;
+
+}
