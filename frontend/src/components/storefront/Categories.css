@@ -1,0 +1,22 @@
+.categories-container {
+     display: flex;
+     margin: 20px;
+     justify-content: center;
+     flex-direction: column;
+ }
+
+ .categories-list{
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    justify-content: center;
+ }
+
+ .categories-header{
+    text-align: center;
+    font-family: var(--font-decorative);
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--color-dark);
+ }
+

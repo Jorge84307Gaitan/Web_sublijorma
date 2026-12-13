@@ -9,8 +9,8 @@ import './styles/globals.css';
 import'./styles/reset.css';
 import'./styles/variables.css';
 import './styles/layout.css';
-import './components/storefront/ProductCard.css';
 import './pages/storefront/Home/home.css';
+
 
 
 
